@@ -117,8 +117,8 @@
       p(data-aos="fade-left") La recopilación inicial comprende información del cliente y de su actividad económica, que posteriormente debe organizarse para facilitar su utilización en el proceso:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -215,8 +215,8 @@
           P Antes de continuar con el proceso, la orientación debe brindar elementos que permitan comprender sus condiciones y tomar decisiones informadas:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -240,7 +240,8 @@
           p.mb-2.fw-bold Ejemplo aplicado
           <br>
           <br>
-          p Una propietaria de una tienda manifiesta interés en financiar la compra de una vitrina refrigerada. Durante, la orientación pregunta cuánto recibiría, cuál sería la cuota y si puede disponer del dinero de inmediato.
+          p Una propietaria de una tienda manifiesta interés en financiar la compra de una vitrina refrigerada. Durante la orientación pregunta cuánto recibiría, cuál sería la cuota y si puede disponer del dinero de inmediato.
+          <br>
           <br>
           p La atención adecuada consiste en explicar las características generales del producto, los requisitos y las etapas necesarias antes de definir las condiciones finales. Si todavía no se ha realizado el análisis, no corresponde afirmar cuál será el monto aprobado ni garantizar el desembolso. La orientación clara permite que la persona decida si desea continuar con la solicitud conociendo las condiciones generales del proceso.
       Separador
@@ -318,14 +319,14 @@
                     img(src='@/assets/curso/temas/t4/img8.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Consistencia de la información
-                    p.mb-0 La actividad, la ubicación y el destino de los recursos deben guardar coherencia con lo informado por el cliente y con las demás fuentes utilizadas.
+                    p.text-center.mb-0 La actividad, la ubicación y el destino de los recursos deben guardar coherencia con lo informado por el cliente y con las demás fuentes utilizadas.
               .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
                 .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
                   figure.mb-0
                     img(src='@/assets/curso/temas/t4/img9.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Registro de hallazgos
-                    p.mb-0 Una diferencia importante debe aclararse y registrarse. No corresponde modificar u omitir datos para hacerlos coincidir; debe quedar constancia de la fuente utilizada y del resultado obtenido.
+                    p.text-center.mb-0 Una diferencia importante debe aclararse y registrarse. No corresponde modificar u omitir datos para hacerlos coincidir; debe quedar constancia de la fuente utilizada y del resultado obtenido.
             //- Fin Tarjetas
             p(data-aos="fade-left") El siguiente caso permite reconocer cómo proceder ante una diferencia entre la información declarada y los soportes disponibles:
       .bloque-texto-g.bloque-texto-g--inverso.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-5(data-aos="fade-left")

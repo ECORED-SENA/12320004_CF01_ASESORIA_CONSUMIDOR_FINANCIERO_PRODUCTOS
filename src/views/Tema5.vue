@@ -196,7 +196,7 @@
       .row
         #t_5_3.titulo-segundo.color-acento-contenido(data-aos="fade-right")
           h2 5.3 Metas del analista y metas institucionales
-      p(data-aos="fade-left") Las metas permiten orientar y evaluar la gestión durante un periodo y establecer cómo los resultados individuales contribuyen a los objetivos de la entidad. En instituciones microfinancieras pueden relacionarse con la colocación, la calidad de cartera y el número de créditos, junto con el seguimiento de indicadores de desempeño.
+      p(data-aos="fade-left") Las metas permiten orientar y evaluar la gestión durante un periodo y establecer cómo los resultados individuales contribuyen a los objetivos de la entidad. En instituciones microfinancieras, pueden relacionarse con la colocación, la calidad de cartera y el número de créditos, junto con el seguimiento de indicadores de desempeño.
       Separador
       //- Título nivel 3 - Imagen
       .titulo-tercer-nivel.mb-5.mt-3(data-aos="fade-right")
@@ -273,8 +273,8 @@
           p La planeación y el seguimiento permiten organizar la gestión y revisar sus condiciones cuando los resultados no corresponden con las metas establecidas:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -400,8 +400,8 @@
           p La gestión responsable requiere comprender la relación con los clientes y orientar las nuevas operaciones según sus condiciones:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure

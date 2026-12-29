@@ -25,8 +25,8 @@
           p Para relacionar las soluciones con cada situación, se presentan el alcance, las necesidades, la inclusión financiera y una aplicación práctica:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -73,7 +73,7 @@
               h4.mb-2(style="color:#5cdbc1") Microfinanzas y necesidades financieras de los micronegocios
               p.mb-0.text-white El documento profundiza en las necesidades financieras de los micronegocios, la inclusión financiera y los elementos del enfoque microfinanciero. Incluye tablas y un caso aplicado a una panadería.
             .mt-3.mt-lg-0.ps-lg-4            
-              a.btn.btn-custom-download.w-buttons.d-flex.align-items-center.justify-content-center.p-3(:href="obtenerLink('/downloads/Anexos/Anexo_01_Microfinanzas_Necesidades_Financieras.pdf')" target="_blank")
+              a.btn.btn-custom-download.w-buttons.d-flex.align-items-center.justify-content-center.p-3(:href="obtenerLink('/downloads/Anexo_01_Microfinanzas_Necesidades_Financieras.pdf')" target="_blank")
                 span.fw-bold.me-2 Descargar
                 i.fas.fa-file-download
       Separador
@@ -256,21 +256,21 @@
               img(src='@/assets/curso/temas/t1/tarjeta04_1.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Servicios sin financiación
-              p.mb-0 Una persona puede utilizar productos de depósito o canales de pago y transferencia sin solicitar financiación. La atención microfinanciera no siempre origina deuda.
+              p.text-center.mb-0 Una persona puede utilizar productos de depósito o canales de pago y transferencia sin solicitar financiación. La atención microfinanciera no siempre origina deuda.
         .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
           .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow
             figure.mb-0
               img(src='@/assets/curso/temas/t1/tarjeta04_2.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Microcrédito dentro de las microfinanzas
-              p.mb-0 El microcrédito forma parte de las soluciones microfinancieras cuando una microempresa necesita financiación. Su orientación exige identificar la finalidad de los recursos.
+              p.text-center.mb-0 El microcrédito forma parte de las soluciones microfinancieras cuando una microempresa necesita financiación. Su orientación exige identificar la finalidad de los recursos.
         .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
           .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow
             figure.mb-0
               img(src='@/assets/curso/temas/t1/tarjeta04_3.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Selección según la necesidad
-              p.mb-0 Banca de las oportunidades recomienda identificar la necesidad y el uso de los recursos antes de seleccionar un crédito. También se evalúan tasa, plazo y pago (Valderrama Casas, 2021).
+              p.text-center.mb-0 Banca de las oportunidades recomienda identificar la necesidad y el uso de los recursos antes de seleccionar un crédito. También se evalúan tasa, plazo y pago (Valderrama Casas, 2021).
       //- Fin Tarjetas
       p.mb-5(data-aos="fade-left") Las necesidades de una pequeña tienda permiten aplicar la relación entre servicios financieros y financiación:
       .row.justify-content-center.align-items-stretch.mb-2.g-0(data-aos="fade-right")
@@ -308,22 +308,22 @@
                           img(src='@/assets/curso/temas/t1/tarjeta05_1.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Tienda de barrio
-                            p Una tienda de barrio registra ventas diarias y requiere reposición frecuente de inventario. Estas condiciones influyen en sus gastos y necesidades de financiación.
+                            p.text-center Una tienda de barrio registra ventas diarias y requiere reposición frecuente de inventario. Estas condiciones influyen en sus gastos y necesidades de financiación.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t1/tarjeta05_2.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Actividad agrícola
-                            p Una actividad agrícola puede concentrar sus ingresos después de la cosecha. La periodicidad de esos ingresos orienta la recopilación de información.
+                            p.text-center Una actividad agrícola puede concentrar sus ingresos después de la cosecha. La periodicidad de esos ingresos orienta la recopilación de información.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t1/tarjeta05_3.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Taller
-                            p Un taller puede depender de órdenes de servicio y compras de repuestos. Estas condiciones inciden en sus ingresos y gastos.
+                            p.text-center Un taller puede depender de órdenes de servicio y compras de repuestos. Estas condiciones inciden en sus ingresos y gastos.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t1/tarjeta05_4.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Unidad dedicada a alimentos
-                            p Una unidad dedicada a alimentos puede combinar compra de materias primas, transformación y venta directa. Estas operaciones inciden en sus gastos e ingresos.
+                            p.text-center Una unidad dedicada a alimentos puede combinar compra de materias primas, transformación y venta directa. Estas operaciones inciden en sus gastos e ingresos.
                     .col-lg-4.order-lg-1.d-none.d-lg-block
                       figure
                         img(src='@/assets/curso/temas/t1/img5.png', style="width: 500px", data-aos="zoom-in").m-auto
@@ -476,23 +476,23 @@
                       tr
                         td Establecimientos de crédito
                         td Pueden ofrecer productos financieros y diferentes modalidades de crédito de acuerdo con su naturaleza y autorización.
-                        td Superintendencia Financiera de Colombia
+                        td Superintendencia Financiera de Colombia.
                       tr
                         td Cooperativas financieras
                         td Desarrollan actividad financiera bajo la regulación aplicable al sector financiero cooperativo.
-                        td Superintendencia Financiera de Colombia
+                        td Superintendencia Financiera de Colombia.
                       tr
                         td Cooperativas de ahorro y crédito
                         td Captan ahorro y colocan recursos principalmente entre sus asociados, conforme con su autorización.
-                        td Superintendencia de la Economía Solidaria
+                        td Superintendencia de la Economía Solidaria.
                       tr
                         td Cooperativas multiactivas o integrales con sección de ahorro y crédito
                         td Pueden desarrollar actividad financiera con sus asociados cuando se encuentran autorizadas.
-                        td Superintendencia de la Economía Solidaria
+                        td Superintendencia de la Economía Solidaria.
                       tr
                         td Entidades microfinancieras no vigiladas por SFC o SES
                         td Participan principalmente en actividades de financiación y atención de segmentos microempresariales según su naturaleza jurídica.
-                        td Depende de su estructura y régimen aplicable
+                        td Depende de su estructura y régimen aplicable.
             //- FinTabla
       .row.mb-5.justify-content-center.align-items-start        
         .col-12.col-sm-9.col-lg-5.mb-4.mb-lg-0.order-1.order-lg-2(data-aos="fade-right")
@@ -532,5 +532,4 @@ export default {
 }
 </script>
 
-<style lang="sass"></style>
 <style lang="sass"></style>

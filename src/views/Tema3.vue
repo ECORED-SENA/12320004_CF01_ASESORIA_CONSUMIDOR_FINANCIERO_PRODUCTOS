@@ -91,7 +91,7 @@
                   img(src='@/assets/curso/temas/t3/tarjeta01_2.png')
               .col-md-6
                 h4 Pertenencia al mercado objetivo
-                p Pertenecer al mercado objetivo no implica automáticamente cumplir las condiciones para recibir un crédito. Posteriormente deben aplicarse los procedimientos de recopilación, verificación y análisis establecidos para determinar si la solicitud puede continuar.
+                p Pertenecer al mercado objetivo no implica automáticamente cumplir las condiciones para recibir un crédito. Posteriormente, deben aplicarse los procedimientos de recopilación, verificación y análisis establecidos para determinar si la solicitud puede continuar.
       //- Cierres Pestanas horizontales
       p(data-aos="fade-left") El siguiente caso ejemplifica cómo el mercado objetivo orienta la identificación inicial de posibles clientes:
       .bloque-texto-g.bloque-texto-g--inverso.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-5(data-aos="fade-left")
@@ -276,14 +276,14 @@
                     img(src='@/assets/curso/temas/t3/tarjeta04_1.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Identificación inicial
-                    p.mb-0 Permite explicar el producto y recopilar información básica para determinar si el posible cliente puede continuar en el proceso.
+                    p.text-center.mb-0 Permite explicar el producto y recopilar información básica para determinar si el posible cliente puede continuar en el proceso.
               .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
                 .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
                   figure.mb-0
                     img(src='@/assets/curso/temas/t3/tarjeta04_2.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Análisis posterior
-                    p.mb-0 La aprobación depende de las verificaciones y del análisis establecidos por la entidad. En las entidades vigiladas, la información suministrada debe permitir decisiones informadas (Ley 1328, 2009).
+                    p.text-center.mb-0 La aprobación depende de las verificaciones y del análisis establecidos por la entidad. En las entidades vigiladas, la información suministrada debe permitir decisiones informadas (Ley 1328, 2009).
             //- Fin Tarjetas
             p(data-aos="fade-left") El siguiente caso permite diferenciar la identificación de un cliente potencial de la decisión posterior sobre la financiación:
       .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5.mb-5(data-aos="fade-left")
@@ -293,7 +293,7 @@
           p.mb-2.fw-bold Ejemplo aplicado
           <br>
           <br>
-          p Durante un recorrido por una zona comercial se identifica un pequeño establecimiento dedicado a la venta de alimentos. La actividad se encuentra dentro del segmento atendido y su propietario manifiesta que necesita recursos para comprar una nevera y aumentar la mercancía disponible.
+          p Durante un recorrido por una zona comercial, se identifica un pequeño establecimiento dedicado a la venta de alimentos. La actividad se encuentra dentro del segmento atendido y su propietario manifiesta que necesita recursos para comprar una nevera y aumentar la mercancía disponible.
       Separador
       //- Inicio Tema3.4
       .row
@@ -331,7 +331,7 @@
                         td No debe confundirse la visita con una aprobación.
                       tr
                         td Ferias o jornadas
-                        td Permiten contactar varios clientes potenciales en un mismo espacio.
+                        td Permiten contactar varios a clientes potenciales en un mismo espacio.
                         td La información debe ser uniforme y verificable.
                       tr
                         td Referidos
@@ -369,14 +369,14 @@
                     img(src='@/assets/curso/temas/t3/tarjeta05_1.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Información que debe comunicarse
-                    p.mb-0 La información debe permitir al consumidor comprender las condiciones del producto y comparar las alternativas disponibles.
+                    p.text-center.mb-0 La información debe permitir al consumidor comprender las condiciones del producto y comparar las alternativas disponibles.
               .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
                 .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
                   figure.mb-0
                     img(src='@/assets/curso/temas/t3/tarjeta05_2.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Promesas que deben evitarse
-                    p.mb-0 Expresiones como «crédito garantizado», «aprobación inmediata» o «sin requisitos» solo pueden utilizarse si corresponden estrictamente a las condiciones reales y permitidas del producto.
+                    p.text-center.mb-0 Expresiones como «crédito garantizado», «aprobación inmediata» o «sin requisitos» solo pueden utilizarse si corresponden estrictamente a las condiciones reales y permitidas del producto.
             //- Fin Tarjetas
             p(data-aos="fade-left") El siguiente caso aplica la comunicación responsable durante la promoción de una alternativa de financiación:
       .bloque-texto-g.bloque-texto-g--inverso.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-5(data-aos="fade-left")
@@ -388,7 +388,8 @@
           <br>
           p En una plaza de mercado se realiza una jornada para presentar una línea de financiación destinada a pequeños comerciantes. Durante la actividad se explican la finalidad del producto, las condiciones generales, los documentos iniciales y las etapas del proceso.
           <br>
-          p Una comerciante manifiesta interés y pregunta si por tener varios años de funcionamiento su solicitud está automáticamente aprobada. La orientación adecuada consiste en explicar que esa trayectoria puede formar parte de la información analizada, pero que la decisión dependerá del cumplimiento de los requisitos y de las verificaciones posteriores. Así, la promoción genera una oportunidad comercial sin alterar las reglas del proceso.
+          <br>
+          p Una comerciante manifiesta interés y pregunta si, por tener varios años de funcionamiento, su solicitud está automáticamente aprobada. La orientación adecuada consiste en explicar que esa trayectoria puede formar parte de la información analizada, pero que la decisión dependerá del cumplimiento de los requisitos y de las verificaciones posteriores. Así, la promoción genera una oportunidad comercial sin alterar las reglas del proceso.
       Separador
       //- Inicio Tema3.5
       .row
@@ -422,37 +423,37 @@
                           img(src='@/assets/curso/temas/t3/tarjeta06_1.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Entrevista
-                            p Permite obtener información sobre la actividad, la necesidad financiera, la trayectoria y las características generales del negocio.
+                            p.text-center Permite obtener información sobre la actividad, la necesidad financiera, la trayectoria y las características generales del negocio.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_2.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Formulario institucional
-                            p Organiza los datos requeridos por la entidad para iniciar el procedimiento.
+                            p.text-center Organiza los datos requeridos por la entidad para iniciar el procedimiento.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_3.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Visita al negocio
-                            p Permite obtener información sobre la existencia, ubicación y características de la actividad. La Ley 590 de 2000 contempla la visita para verificar el estado de la actividad empresarial (Ley 590, 2000).
+                            p.text-center Permite obtener información sobre la existencia, ubicación y características de la actividad. La Ley 590 de 2000 contempla la visita para verificar el estado de la actividad empresarial (Ley 590, 2000).
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_4.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Documentos y soportes
-                            p Aportan evidencia sobre determinados datos suministrados por el cliente.
+                            p.text-center Aportan evidencia sobre determinados datos suministrados por el cliente.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_1.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Referencias
-                            p Proporcionan información complementaria conforme con el procedimiento institucional. La comprobación de referencias está contemplada entre las actividades especializadas relacionadas con el microcrédito (Ley 590, 2000).
+                            p.text-center Proporcionan información complementaria conforme con el procedimiento institucional. La comprobación de referencias está contemplada entre las actividades especializadas relacionadas con el microcrédito (Ley 590, 2000).
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_2.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Registros internos
-                            p Permiten consultar antecedentes de la relación del cliente con la organización, cuando existan.
+                            p.text-center Permiten consultar antecedentes de la relación del cliente con la organización, cuando existan.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t3/tarjeta06_3.png').w-100
                           .p-4
                             h4.card-title.text-center.mb-3 Información crediticia autorizada
-                            p Aporta datos financieros y crediticios utilizados conforme con las finalidades y condiciones de la regulación aplicable (Ley 1266, 2008).
+                            p.text-center Aporta datos financieros y crediticios utilizados conforme con las finalidades y condiciones de la regulación aplicable (Ley 1266, 2008).
                     .col-lg-4.order-lg-1.d-none.d-lg-block
                       figure
                         img(src='@/assets/curso/temas/t3/img11.png', style="width: 500px", data-aos="zoom-in").m-auto

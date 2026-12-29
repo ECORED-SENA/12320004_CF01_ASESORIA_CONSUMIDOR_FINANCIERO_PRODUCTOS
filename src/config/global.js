@@ -230,7 +230,7 @@ export default {
       {
         icono: 'fas fa-file-pdf',
         titulo: 'Descargar PDF',
-        download: 'downloads/12320004_CF01_CFA.pdf',
+        download: 'downloads/12320004_CF01_CFA.zip',
       },
       {
         icono: 'fas fa-download',
@@ -325,25 +325,25 @@ export default {
     {
       referencia:
         'Banca de las Oportunidades. (s. f.-a). Preguntas frecuentes.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/preguntas-frecuentes',
+      link: '',
     },
     {
       referencia: 'Banca de las Oportunidades. (s. f.-b). Quiénes somos.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/quienes-somos',
+      link: '',
     },
     {
       referencia: 'Banca de las Oportunidades. (s. f.-c). Reportes anuales.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/publicaciones/reportes-anuales',
+      link: '',
     },
     {
       referencia:
         'Banca de las Oportunidades. (2026, 16 de julio). 24 arquetipos de micronegocios: una nueva mirada para su inclusión financiera.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/node/1256',
+      link: '',
     },
     {
       referencia:
         'Banca de las Oportunidades, & Superintendencia Financiera de Colombia. (2026, 24 de agosto). Reporte de inclusión financiera 2025.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/node/1263',
+      link: '',
     },
     {
       referencia:
@@ -453,7 +453,7 @@ export default {
     {
       referencia:
         'Valderrama Casas, J. A. (2021, 19 de abril). ¿Cómo escoger adecuadamente un producto de crédito? Banca de las Oportunidades.',
-      link: 'https://www.bancadelasoportunidades.gov.co/es/blogs/blog-de-bdo/como-escoger-adecuadamente-un-producto-de-credito',
+      link: '',
     },
   ],
   creditos: [
@@ -463,7 +463,7 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06  <br> Responsable Ecosistema Virtual de Recursos Educativos Digitales  ',
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -502,7 +502,7 @@ export default {
         },
         {
           nombre: 'Alejandro Delgado Acosta ',
-          cargo: 'Intérprete lenguaje de señas  ',
+          cargo: 'Intérprete lenguaje de señas',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },

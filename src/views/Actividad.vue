@@ -21,10 +21,10 @@ export default {
     cuestionario: {
       tema: 'Fundamentos, regulación y gestión comercial de las microfinanzas',
       titulo:
-        'Cuestionario de verificación sobre fundamentos, regulación y gestión comercial de las microfinanzas',
+        'Cuestionario',
       introduccion:
         '<b>Objetivo:</b> verificar la capacidad para reconocer los fundamentos de las microfinanzas y el microcrédito, interpretar el marco regulatorio y los límites de actuación, identificar el mercado objetivo, la zonificación y la promoción del crédito, caracterizar y seleccionar al cliente potencial, y reconocer el perfil del analista y la gestión responsable de la relación con el cliente.',
-      barajarPreguntas: false,
+      barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [

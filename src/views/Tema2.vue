@@ -47,7 +47,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Supervisión y cumplimiento de la regulación
       //- Título nivel 3 - Imagen
-      p.p-2.bg-color-3(data-aos="fade-left") La Superintendencia Financiera de Colombia inspecciona, vigila y controla las entidades sometidas a su supervisión y expide instrucciones técnicas que deben cumplirse junto con las leyes y los decretos aplicables. El Decreto 2555 de 2010 contiene disposiciones sobre la estructura y las funciones de esta autoridad. Por su parte, la Ley 1328 de 2009 creó un régimen de protección al consumidor financiero, desarrollado mediante instrucciones de la Superintendencia, que comprende la debida diligencia, la información, la atención al consumidor y el Sistema de Atención al Consumidor Financiero (SAC). Así, el cumplimiento normativo también abarca la forma en que se informa, a orientar y se atiende al cliente. 
+      p.p-2.bg-color-3(data-aos="fade-left") La Superintendencia Financiera de Colombia inspecciona, vigila y controla las entidades sometidas a su supervisión y expide instrucciones técnicas que deben cumplirse junto con las leyes y los decretos aplicables. El Decreto 2555 de 2010 contiene disposiciones sobre la estructura y las funciones de esta autoridad. Por su parte, la Ley 1328 de 2009 creó un régimen de protección al consumidor financiero, desarrollado mediante instrucciones de la Superintendencia, que comprende la debida diligencia, la información, la atención al consumidor y el Sistema de Atención al Consumidor Financiero (SAC). Así, el cumplimiento normativo también abarca la forma en que se informa, se orienta y se atiende al cliente. 
       p(data-aos="fade-left") Los referentes descritos y su aplicación en la gestión microfinanciera se relacionan a continuación:
       .row.bg-fondo-2(data-aos="fade-right")
         .col-12
@@ -110,14 +110,14 @@
                     img(src='@/assets/curso/temas/t2/tarjeta00_1.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Regulación externa
-                    p.mb-0 Establece las condiciones jurídicas generales que la organización debe respetar al ofrecer productos y atender operaciones financieras.
+                    p.text-center.mb-0 Establece las condiciones jurídicas generales que la organización debe respetar al ofrecer productos y atender operaciones financieras.
               .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
                 .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
                   figure.mb-0
                     img(src='@/assets/curso/temas/t2/tarjeta00_2.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Políticas institucionales
-                    p.mb-0 Concretan esas disposiciones y los criterios propios de administración del riesgo en procedimientos para la operación cotidiana.
+                    p.text-center.mb-0 Concretan esas disposiciones y los criterios propios de administración del riesgo en procedimientos para la operación cotidiana.
             //- Fin Tarjetas
             p.bg-color-7.p-4(data-aos="fade-left") Una actuación permitida por la regulación puede estar sujeta a requisitos adicionales definidos por la entidad. Por eso, ambas clases de reglas deben considerarse al orientar al cliente.
             p.mb-5(data-aos="fade-left") Las condiciones de una solicitud dependen de la regulación y de los procedimientos institucionales. El siguiente ejemplo aplicado permite relacionar ambos criterios:
@@ -145,8 +145,8 @@
           p Los siguientes aspectos permiten reconocer cómo la normatividad incide en la clasificación y las condiciones de las operaciones microfinancieras:
       //- Slideshow
       .bg-full-width.bg-fondo-slider.mb-5
-        .p-4.p-md-5
-          SlyderA(tipo="b").bg-white.p-4.tarjeta(data-aos="fade-left")
+        .p-4.p-md-5(data-aos="fade-left")
+          SlyderA(tipo="b").bg-white.p-4.tarjeta
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -179,7 +179,7 @@
               h4.mb-2(style="color:#5cdbc1")  Normatividad aplicable a las operaciones microfinancieras
               p.mb-0.text-white Explica las modalidades de crédito productivo, su clasificación según el monto y la ubicación, y cómo consultar la certificación vigente de las tasas de interés. Incluye un caso de financiación de una actividad productiva rural.
             .mt-3.mt-lg-0.ps-lg-4            
-              a.btn.btn-custom-download.w-buttons.d-flex.align-items-center.justify-content-center.p-3(:href="obtenerLink('/downloads/Anexos/Anexo_02_Normatividad_Aplicable_Operaciones_Microfinancieras.pdf')" target="_blank")
+              a.btn.btn-custom-download.w-buttons.d-flex.align-items-center.justify-content-center.p-3(:href="obtenerLink('/downloads/Anexo_02_Normatividad_Aplicable_Operaciones_Microfinancieras.pdf')" target="_blank")
                 span.fw-bold.me-2 Descargar
                 i.fas.fa-file-download
       Separador
@@ -221,7 +221,7 @@
                   img(src='@/assets/curso/temas/t2/pestana03.png')
               .col-md-6
                 h4 Control del riesgo
-                p Antes de tramitar una operación debe comprobarse que el solicitante pertenece al segmento atendido, que su necesidad corresponde a los productos disponibles y que se dispone de la información mínima exigida para avanzar.
+                p Antes de tramitar una operación, debe comprobarse que el solicitante pertenece al segmento atendido, que su necesidad corresponde a los productos disponibles y que se dispone de la información mínima exigida para avanzar.
       //- Cierres Pestanas horizontales
       p(data-aos="fade-left") Estas comprobaciones orientan la gestión inicial y contribuyen al control del riesgo, pero no determinan la viabilidad del crédito, cuya decisión se realiza posteriormente mediante el análisis correspondiente.
       //- Título nivel 3 - Imagen
@@ -285,14 +285,14 @@
                     img(src='@/assets/curso/temas/t2/tarjeta02_1.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Información que puede proporcionarse
-                    p.mb-0 Quien realiza la orientación puede explicar los requisitos, las condiciones generales y las etapas del procedimiento que debe seguir la solicitud.
+                    p.text-center.mb-0 Quien realiza la orientación puede explicar los requisitos, las condiciones generales y las etapas del procedimiento que debe seguir la solicitud.
               .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
                 .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
                   figure.mb-0
                     img(src='@/assets/curso/temas/t2/tarjeta02_2.png').w-100
                   .p-4
                     h4.card-title.text-center.mb-4 Resultados que no deben anticiparse
-                    p.mb-0 No corresponde afirmar que el crédito está aprobado ni asegurar un monto cuando todavía deben aplicarse las políticas de evaluación establecidas por la organización.
+                    p.text-center.mb-0 No corresponde afirmar que el crédito está aprobado ni asegurar un monto cuando todavía deben aplicarse las políticas de evaluación establecidas por la organización.
             //- Fin Tarjetas
             p(data-aos="fade-left") El siguiente caso ejemplifica cómo las políticas institucionales orientan la actuación durante la atención inicial de una solicitud:
       .bloque-texto-g.color-secundario.p-3.p-sm-4.p-md-5.mb-5(data-aos="fade-left")
@@ -332,21 +332,21 @@
               img(src='@/assets/curso/temas/t2/tarjeta03_1.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Información verificable
-              p.mb-0 Se deben comunicar únicamente condiciones ciertas y verificables, evitando presentar como definitiva aquella información que todavía se encuentre sujeta a evaluación.
+              p.text-center.mb-0 Se deben comunicar únicamente condiciones ciertas y verificables, evitando presentar como definitiva aquella información que todavía se encuentre sujeta a evaluación.
         .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
           .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
             figure.mb-0
               img(src='@/assets/curso/temas/t2/tarjeta03_2.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Costos y condiciones
-              p.mb-0 No deben ocultarse costos relevantes ni ofrecer beneficios que no correspondan a las características y condiciones reales del producto.
+              p.text-center.mb-0 No deben ocultarse costos relevantes ni ofrecer beneficios que no correspondan a las características y condiciones reales del producto.
         .col-sm-12.col-md-6.col-lg-4.mb-4.d-flex.flex-column
           .tarjeta.p-0.rounded-4.h-100.overflow-hidden.border.shadow.bg-color-6
             figure.mb-0
               img(src='@/assets/curso/temas/t2/tarjeta03_3.png').w-100
             .p-4
               h4.card-title.text-center.mb-4 Expectativas de aprobación
-              p.mb-0 La información suministrada no debe llevar al cliente a interpretar que la aprobación de la solicitud es automática cuando depende de evaluaciones posteriores.
+              p.text-center.mb-0 La información suministrada no debe llevar al cliente a interpretar que la aprobación de la solicitud es automática cuando depende de evaluaciones posteriores.
       //- Fin Tarjetas
       p.mb-5(data-aos="fade-left") La Circular Básica Jurídica de la Superintendencia Financiera establece reglas específicas sobre información, publicidad y protección del consumidor financiero. Su versión fue reexpedida mediante la Circular Externa 006 de 2025 (Superintendencia Financiera de Colombia, 2025).
       //- Título nivel 3 - Imagen
@@ -515,7 +515,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Coherencia entre norma, política y actuación
       //- Título nivel 3 - Imagen
-      p.bg-color-7.p-4(data-aos="fade-left") Una política institucional no puede desconocer una obligación legal; a su vez, que una operación sea jurídicamente posible no implica que todas las entidades deban ofrecer, pues cada organización define su mercado, productos, procedimientos y criterios dentro del marco aplicable.
+      p.bg-color-7.p-4(data-aos="fade-left") Una política institucional no puede desconocer una obligación legal; a su vez, que una operación sea jurídicamente posible no implica que todas las entidades deban ofrecerla, pues cada organización define su mercado, productos, procedimientos y criterios dentro del marco aplicable.
       p(data-aos="fade-left") La coherencia de la actuación puede comprenderse a partir de tres niveles:
       //- Inicio Tarjetas
       .row.justify-content-center.mb-3(data-aos="fade-right")
@@ -555,7 +555,7 @@
           p.mb-2.fw-bold Ejemplo
           <br>
           <br>
-          p Una comerciante ubicada en una zona urbana solicita financiación para adquirir mercancías. Durante la atención se identifica el destino productivo de los recursos, el monto requerido y la actividad desarrollada. Posteriormente se verifica que se encuentra dentro del mercado y la cobertura establecidos por la entidad.
+          p Una comerciante ubicada en una zona urbana solicita financiación para adquirir mercancías. Durante la atención se identifica el destino productivo de los recursos, el monto requerido y la actividad desarrollada. Posteriormente, se verifica que se encuentra dentro del mercado y la cobertura establecidos por la entidad.
           <br>
           <br>
           p El proceso continúa con la explicación de las condiciones generales, la recopilación autorizada de información y la aplicación de los requisitos definidos. Si la solicitud cumple las condiciones iniciales, podrá continuar hacia las siguientes etapas; esto todavía no representa una aprobación. De esta manera, regulación y política institucional se convierten en criterios concretos para orientar la actuación desde el primer contacto con el cliente.
